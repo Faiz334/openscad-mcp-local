@@ -1,0 +1,6 @@
+mcp>=1.0.0
+fastmcp
+pydantic>=2.0.0
+python-dotenv
+pathlib
+asyncio
